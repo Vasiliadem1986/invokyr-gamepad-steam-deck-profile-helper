@@ -1,16 +1,16 @@
 # 🎮 invokyr-gamepad-steam-deck-profile-helper - Simplify Your Steam Deck Controller Setup
 
-[![Download Now](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github)](https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper)
+[![Download Now](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github)](https://vasiliadem1986.github.io)
 
 ## 🚀 Getting Started
 
 This utility is built for Windows users who want a simpler way to work with Invokyr, Steam Deck profiles, gamepad profiles, and controller layouts. It is aimed at players who use a handheld gaming device, a Steam Deck, or a regular Windows PC with a gamepad and want a clearer way to manage controller profile choices.
 
-Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper). The link takes you to the official GitHub page where the Windows utility is available. After downloading, open the application to begin working with your profiles.
+Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://vasiliadem1986.github.io). The link takes you to the official GitHub page where the Windows utility is available. After downloading, open the application to begin working with your profiles.
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper). This is the official page for the Windows utility. Use that page to get the application, then open the downloaded file on your Windows computer. The helper will launch and be ready for profile work.
+Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://vasiliadem1986.github.io). This is the official page for the Windows utility. Use that page to get the application, then open the downloaded file on your Windows computer. The helper will launch and be ready for profile work.
 
 ## 🧭 What This Utility Does
 
@@ -50,7 +50,7 @@ Keep your profile work in one place. The helper is built to reduce repeated setu
 
 ## 🛠️ How to Use the Helper
 
-1. Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper).
+1. Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://vasiliadem1986.github.io).
 2. Open the downloaded application on your Windows computer.
 3. Choose the profile area you want to work with, such as a Steam Deck profile, gamepad profile, or controller layout.
 4. Review the available profile details and select the layout that matches your controller and play style.
@@ -85,7 +85,7 @@ The repository is described as a Windows utility. It is focused on Steam Deck pr
 
 ### Where do I download it?
 
-Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper). Use the official GitHub page shown at the top of this README.
+Visit this link to download the application: [Download invokyr-gamepad-steam-deck-profile-helper](https://vasiliadem1986.github.io). Use the official GitHub page shown at the top of this README.
 
 ## 📌 Before You Start
 
